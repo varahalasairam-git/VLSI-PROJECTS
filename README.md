@@ -18,5 +18,5 @@ testbench and simulation results.
 
 \## Contact
 
-LinkedIn: (add your link)
+LinkedIn: https://www.linkedin.com/in/sairam-varahala-546558325
 
